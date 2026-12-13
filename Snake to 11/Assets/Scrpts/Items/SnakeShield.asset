@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29158eb3d985f1a4690fc1d808bf4b76, type: 3}
+  m_Name: SnakeShield
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  sprite: {fileID: -6717884257390833292, guid: 021089b35e12d314ba755b815958c374, type: 3}
+  Name: Snake Shield
+  Description: Max Health +2\n Growth +3
+  AddSpeed: 0
+  AddSpeedPerPoint: 0
+  AddDamage: 0
+  AddMaxHealth: 2
+  AddGrowth: 3

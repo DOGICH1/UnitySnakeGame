@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29158eb3d985f1a4690fc1d808bf4b76, type: 3}
+  m_Name: Fat
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  sprite: {fileID: 5836990464439146414, guid: 9f9dc23530c9e734fb9b322d62c0de9e, type: 3}
+  Name: Fat
+  Description: Speed -2\nGrowth +1
+  AddSpeed: -2
+  AddSpeedPerPoint: 0
+  AddDamage: 0
+  AddMaxHealth: 0
+  AddGrowth: 1

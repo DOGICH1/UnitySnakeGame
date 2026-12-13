@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity\\unity projects\\Snake to 11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\playerstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\headmover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\headmover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\ItemPick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scrpts\\ItemPick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\missle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\missle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\fire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\fire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\healthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\healthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\initializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\initializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\misslelauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\misslelauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\applemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\applemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\tilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\tilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\eventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\eventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\speedlevelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\speedlevelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\levelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\levelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unity\\unity projects\\snake to 11\\assets\\scrpts\\colorrandomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scrpts\\colorrandomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MissleLauncher.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\MissleLauncher.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\MissleLauncher.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\MissleLauncher.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\MissleLauncher.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T18:55:38.757Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Fire.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Fire.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\Fire.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Fire.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\Fire.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T17:53:33.758Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Missle.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Missle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\Missle.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Missle.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\Missle.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:53:21.424Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EventHandler.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\EventHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\EventHandler.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\EventHandler.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\EventHandler.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA9wB0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:41:00.166Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerStats.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\PlayerStats.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\PlayerStats.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\PlayerStats.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\PlayerStats.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T22:03:06.792Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LevelController.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\LevelController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\LevelController.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\LevelController.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\LevelController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwDAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T20:56:33.468Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SpeedLevelController.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\SpeedLevelController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\SpeedLevelController.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\SpeedLevelController.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\SpeedLevelController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA4wCgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T22:21:38.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HealthManager.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\HealthManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\HealthManager.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\HealthManager.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\HealthManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA0wBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:00:37.866Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Initializer.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Initializer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\Initializer.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\Initializer.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\Initializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T13:08:33.193Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TileManager.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\TileManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\TileManager.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\TileManager.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\TileManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T20:38:58.233Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppleManager.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\AppleManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\AppleManager.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\AppleManager.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\AppleManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T20:31:48.994Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeadMover.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\HeadMover.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\HeadMover.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\HeadMover.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\HeadMover.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwGoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T12:44:36.225Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\PlayerController.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\PlayerController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswDQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:54:51.331Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColorRandomizer.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\ColorRandomizer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\ColorRandomizer.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\ColorRandomizer.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\ColorRandomizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T20:14:17.442Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemPick.cs",
+              "DocumentMoniker": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\ItemPick.cs",
+              "RelativeDocumentMoniker": "Assets\\Scrpts\\ItemPick.cs",
+              "ToolTip": "D:\\unity\\unity projects\\Snake to 11\\Assets\\Scrpts\\ItemPick.cs",
+              "RelativeToolTip": "Assets\\Scrpts\\ItemPick.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwCQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T09:25:47.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

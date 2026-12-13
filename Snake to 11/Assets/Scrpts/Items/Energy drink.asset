@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29158eb3d985f1a4690fc1d808bf4b76, type: 3}
+  m_Name: Energy drink
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  sprite: {fileID: -6521511599253771929, guid: 3b0bbc7694bf3674d8619219b1cd1b45, type: 3}
+  Name: Energy drink
+  Description: Speed Gain +1\nMax Health -1\nGrowth -1
+  AddSpeed: 1
+  AddSpeedPerPoint: 0
+  AddDamage: 0
+  AddMaxHealth: -1
+  AddGrowth: -1
